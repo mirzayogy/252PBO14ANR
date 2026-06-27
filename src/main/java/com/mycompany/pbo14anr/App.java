@@ -1,8 +1,11 @@
 package com.mycompany.pbo14anr;
 
 import com.mycompany.pbo14anr.model.Mahasiswa;
+import com.mycompany.pbo14anr.model.MahasiswaTransfer;
 
 public class App {
+    
+    //Ujian pilihan ganda
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
@@ -37,6 +40,20 @@ public class App {
         Mahasiswa saya = new Mahasiswa(3, "0003", "Trio", 3.33);
         
         saya.viewData();
+        //ini tidak bisa karena method punya subclass/childclass
+//        saya.setIpkSebelumnya(3.2);
+        
+        MahasiswaTransfer mt = new MahasiswaTransfer();
+        
+        mt.setId(4);
+        mt.setNpm("0004");
+        mt.setNama("Padli");
+        mt.setIpk(3.44);
+        mt.setIpkSebelumnya(3.2);
+        
+        mt.viewData();
+        
+//        MahasiswaTransfer mTransfer = new MahasiswaTransfer();
         
     }
 }
